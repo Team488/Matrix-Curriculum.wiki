@@ -14,12 +14,12 @@ Python:
 <ul>
  <li>Advantages:
    <ul>1</ul>
-   <ul>12/ul>
+   <ul>12</ul>
    <ul>3</ul>
  </li>
  <li>Disadvantages:</li>
    <ul>1</ul>
-   <ul>12/ul>
+   <ul>12</ul>
    <ul>3</ul>
 </ul>
 
