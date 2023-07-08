@@ -10,7 +10,7 @@ If you are new to programming or new to the Python language and want to learn it
 
 ## Python vs C++ ##
 
-Python:
+<b>Python:</b>
 <ul>
  <li>Advantages:</li>
    <ul>
@@ -26,7 +26,18 @@ Python:
    </ul>
 </ul>
 
-C++:
-- Advantages:
-
-- Disadvantages:
+<b>C++:</b>
+<ul>
+ <li>Advantages:</li>
+   <ul>
+     <li>1</li>
+     <li>12</li>
+     <li>3</li>
+   </ul>
+ <li>Disadvantages:</li>
+   <ul>
+     <li>1</li>
+     <li>12</li>
+     <li>3</li>
+   </ul>
+</ul>
