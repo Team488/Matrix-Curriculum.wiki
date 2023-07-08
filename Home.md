@@ -12,10 +12,11 @@ If you are new to programming or new to the Python language and want to learn it
 
 Python:
 <ul>
- <li>Advantages:</li>
+ <li>Advantages:
    <ul>1</ul>
    <ul>12/ul>
    <ul>3</ul>
+ </li>
  <li>Disadvantages:</li>
    <ul>1</ul>
    <ul>12/ul>
