@@ -11,8 +11,16 @@ If you are new to programming or new to the Python language and want to learn it
 ## Python vs C++ ##
 
 Python:
-- Advantages:
--- Test
+<ul>
+ <li>Advantages:</li>
+   <ul>1</ul>
+   <ul>12/ul>
+   <ul>3</ul>
+ <li>Disadvantages:</li>
+   <ul>1</ul>
+   <ul>12/ul>
+   <ul>3</ul>
+</ul>
 
 C++:
 - Advantages:
