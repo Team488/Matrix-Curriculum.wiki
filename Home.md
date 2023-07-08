@@ -12,15 +12,18 @@ If you are new to programming or new to the Python language and want to learn it
 
 Python:
 <ul>
- <li>Advantages:
-   <ul>1</ul>
-   <ul>12</ul>
-   <ul>3</ul>
- </li>
+ <li>Advantages:</li>
+   <ul>
+     <li>1</li>
+     <li>12</li>
+     <li>3</li>
+   </ul>
  <li>Disadvantages:</li>
-   <li>1</li>
-   <li>12</li>
-   <li>3</li>
+   <ul>
+     <li>1</li>
+     <li>12</li>
+     <li>3</li>
+   </ul>
 </ul>
 
 C++:
