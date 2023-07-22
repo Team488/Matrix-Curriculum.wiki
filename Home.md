@@ -15,6 +15,37 @@ In terms of using Python for Computer Vision processing, we usually use it for p
 Finally, we rewrite our Python code into C++ as the speed of Python is much slower than C++. 
 
 ---
+## Experimental Curriculum:
+1. Introduction to Images
+   - Pixels, Image Manipulation, Color Space
+   - Grayscale, RGB, HSL, HSV
+
+2. OpenCV Basics
+   - Loading, displaying and saving images
+   - Capturing video from camera frames
+   - Annotating mats: drawing shapes, text
+   - Image operations: pixels, properties (shape, data type), resizing
+   - Bitwise operations
+   - Changing ColorSpace
+
+3. Computer Vision Basics
+    - Transformations
+    - Kernels and Convolution
+
+4. AprilTags (and PhotonVision?)
+   - What is an AprilTag? Families? ID?
+   - Detecting [Python AprilTags](https://pypi.org/project/apriltag/) 
+5. Camera Calibration
+    - Checkerboard
+    - Camera Matrix
+6. Object Detection
+    - Histogram, Morphology.. etc
+
+XBOT Internal Tools:
+1. [MainReactor](https://github.com/Team488/MainReactor)
+
+
+---
 ## Resource Dump: CV Curriculums:
 Here are a list of Computer Vision curriculums/resources that are found online:
 [IV Labs](https://github.com/IvLabs/resources)
