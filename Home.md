@@ -3,12 +3,14 @@
 ## Beginner: Python
 If you are new to programming or new to the Python language and want to learn it, a great resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
 
-However, if you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn it in a non-traditional way, you can consider learning as you go as in you try to think in Java and translate it into Python or simply googling how to do certain things.
+However, if you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you go by thinking in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stays the same no matter which language you are using; the main differences of languages are syntaxes and the levels of abstractions.
 
 For example, you can try searching: 
-- `How to write a Python array `
+- `How to write a Python array`
 - `What is String.toString() in Python`
-- `How to convert a string to a integer in Python`
+- `How to convert a string to an integer in Python`
+
+I would recommend checking out the [Python Documentation Tutorials](https://docs.python.org/3/tutorial/) and the [Documentation](https://docs.python.org/3/index.html) itself.
 
 In terms of using Python for Computer Vision processing, we usually use it for prototyping our ideas since Python is extremely easy to use for programming and prototyping ideas whereas C++ requires a lot of error handling and complicated syntaxes.
 
