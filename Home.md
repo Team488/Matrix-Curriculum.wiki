@@ -1,20 +1,33 @@
 # FRC488 - Computer Vision (Mock) Curriculum
 
-## Beginner: Python
-If you are new to programming or new to the Python language and want to learn it, a great resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
+## Beginner: Python (Zero Programming Experience)
+If you are new to programming or new to the Python language and want to learn it, a great beginner resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
+- [Harvard: CS50P](https://cs50.harvard.edu/python/2022/) is great if you prefer a video and lecture style of learning.
+- [University of Michigan: Python for Everybody](https://www.coursera.org/specializations/python) for concepts broken down into short videos and parts.
 
-However, if you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you go by thinking in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stays the same no matter which language you are using; the main differences of languages are syntaxes and the levels of abstractions.
+Overall, don't be overwhelmed by **which** resource to use. Just pick one and stick with it.
+
+---
+## Beginner: Python (w/ Programming Experience)
+
+If you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you go by thinking in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stays the same no matter which language you are using; the main differences of languages are syntaxes and the levels of abstractions.
 
 For example, you can try searching: 
 - `How to write a Python array`
 - `What is String.toString() in Python`
 - `How to convert a string to an integer in Python`
 
-I would recommend checking out the [Python Documentation Tutorials](https://docs.python.org/3/tutorial/) and the [Documentation](https://docs.python.org/3/index.html) itself if you want to try jumping straight into the Pythonic world.
+If you want to jump straight into the Pythonic world, I would recommend checking out the [Official Python Documentation Tutorials](https://docs.python.org/3/tutorial/) and its [Documentations](https://docs.python.org/3/index.html).
 
-In terms of using Python for Computer Vision processing, we usually use it for prototyping our ideas since Python is extremely easy to write programming and prototyping ideas whereas C++ requires a lot of error handling and complicated syntaxes.
+---
+## Programming Q&A and Overview:
 
-Finally, we will usually rewrite our Python code into C++ as the speed of Python is much slower than C++. 
+Why are we using Python?
+- In terms of using Python for Computer Vision processing, we use it for prototyping our ideas since Python is extremely easy to write code and prototyping ideas compared to the popular counterpart of C++ which requires a lot of error handling and complicated syntaxes. 
+- There are also a lot of libraries and resources written for Computer Vision using the Python language.
+
+Can I use C++ instead?
+- Yes. Normally, we first prototype in Python and if speed is an issue, we will rewrite it into C++. However, if you want a challenge and try using C++, by all means, go for it.
 
 ---
 ## Experimental Curriculum:
