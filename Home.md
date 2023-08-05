@@ -1,12 +1,10 @@
 # FRC488 - Computer Vision (Mock) Curriculum
-
----
 ## Beginner: Command-Line
 
-The command-line is especially important to learn for development because we compile our tools and code via the command-line. We can, however, use an editor/IDE like VS Code, PyCharm, Eclipse to compile our code but that requires a lot of set up to get it right. Even with that, some tools would require specially tuned parameters to be ran in which the IDE cannot do.   
+The command-line is especially important to learn for development because we compile our tools and code via the command-line. We can, however, use an editor/IDE like VS Code, PyCharm, Eclipse to compile our code but that requires a lot of set up to get it right. Even with that, some toIt will also instruct us the usage of feeding inols would require specially tuned parameters to be ran in which the IDE cannot do.   
 
 For example, our MainReactor program can be ran differently based on what arguments is specified in the command-line
-- `> ./main_reactor` is a single argument command which will print out the proper command-line usage of MainReactor. It will also instruct us the usage of feeding in`./main_reactor config[:name][@source]`
+- `> ./main_reactor` is a single argument command which will print out the proper command-line usage of MainReactor. So, it will redirect us to use`./main_reactor config[:name][@source]`
 - `> ./main_reactor rs_color` would initialize the program to run with RealSense Color (rs_color) cameras
 - `> ./main_reactor rs_color rs_depth` would initalize the program to run with RealSense Color (rs_color) and RealSense Depth (rs_depth) cameras.
 - `> ./main_reactor dai_color dai_depth` would initialize the program to run with DepthAI Color and DepthAI Depth cameras.
@@ -18,6 +16,22 @@ So, it's important to learn how to type in the terminal and also how to navigate
 
 **To learn the command-line**, a great resource would be [Command Line Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-command-line-basics) which supplements readings from [The Unix Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
 - For The Unix Shell, the Odin Project recommends working through modules the first 4 modules but Module 4: Pipes and Filters can be skipped for now.
+
+---
+## Beginner: Git & GitHub
+In short, Git is used for source code management. It allows us to store code and track changes that are made to the it. Additionally, it allows us to work on code collaboratively and on different devices. Git is the version control system that manages the source code whereas GitHub is the cloud-based hosting services that allows for repostitory management.
+
+- Very bad and not accurate example but Github is essentially a Google Drive but built for coding. You can store files on the cloud, share your files with other people, view the editing history.. etc.
+
+[Git Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-git-basics) or [Complete Git and Github Tutorial (Video)](https://www.youtube.com/watch?v=apGV9Kg7ics) or [Pro Git Book by Scott Chacon](https://git-scm.com/book/en/v2) are all great resources for learning Git. Pick your poison.
+
+After learning the basics, some important git fundamentals to learn would be:
+- Branching w/ Git: [Learn Git Branching](https://learngitbranching.js.org/)
+    - Visually learn more about committing, branching and basic source tree navigation.
+- Submodules: [Working with submodules by GitHub](https://github.blog/2016-02-01-working-with-submodules/)
+    - How to add submodules and updating.
+---
+Debugging Git Resource: [Oh Shit, Git!?!](https://ohshitgit.com/)
 
 ---
 
