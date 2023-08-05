@@ -1,16 +1,37 @@
 # FRC488 - Computer Vision (Mock) Curriculum
 
+---
+## Beginner: Command-Line
+
+The command-line is especially important to learn for development because we compile our tools and code via the command-line. We can, however, use an editor/IDE like VS Code, PyCharm, Eclipse to compile our code but that requires a lot of set up to get it right. Even with that, some tools would require specially tuned parameters to be ran in which the IDE cannot do.   
+
+For example, our MainReactor program can be ran differently based on what arguments is specified in the command-line
+- `> ./main_reactor` is a single argument command which will print out the proper command-line usage of MainReactor. It will also instruct us the usage of feeding in`./main_reactor config[:name][@source]`
+- `> ./main_reactor rs_color` would initialize the program to run with RealSense Color (rs_color) cameras
+- `> ./main_reactor rs_color rs_depth` would initalize the program to run with RealSense Color (rs_color) and RealSense Depth (rs_depth) cameras.
+- `> ./main_reactor dai_color dai_depth` would initialize the program to run with DepthAI Color and DepthAI Depth cameras.
+
+Note: All these are program specific and the arguments varies based on how the code is written. `rs_color`, `rs_depth`, `dai_color` dai_depth` are how we configured our presets for the code to run.
+
+So, it's important to learn how to type in the terminal and also how to navigate through it to write and run code.
+
+
+**To learn the command-line**, a great resource would be [Command Line Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-command-line-basics) which supplements readings from [The Unix Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
+- For The Unix Shell, the Odin Project recommends working through modules the first 4 modules but Module 4: Pipes and Filters can be skipped for now.
+
+---
+
 ## Beginner: Python (Zero Programming Experience)
 If you are new to programming or new to the Python language and want to learn it, a great beginner resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
-- [Harvard: CS50P](https://cs50.harvard.edu/python/2022/) is great if you prefer a video and lecture style of learning.
-- [University of Michigan: Python for Everybody](https://www.coursera.org/specializations/python) for concepts broken down into short videos and parts.
+- [Harvard: CS50P](https://cs50.harvard.edu/python/2022/) is great if you prefer a video and lecture style of learning. David Malan is a great lecturer and does a good job at explaining the concepts.
+- [University of Michigan: Python for Everybody](https://www.coursera.org/specializations/python) for concepts broken down into shorter videos and parts.
 
-Overall, don't be overwhelmed by **which** resource to use. Just pick one and stick with it.
+Personal advice is to not be overwhelmed by     **what** resource to use but rather to just pick one and stick with it.
 
 ---
 ## Beginner: Python (w/ Programming Experience)
 
-If you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you go by thinking in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stays the same no matter which language you are using; the main differences of languages are syntaxes and the levels of abstractions.
+If you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you think in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stay the same no matter which language you are using; the main differences between languages are syntaxes and the levels of abstractions.
 
 For example, you can try searching: 
 - `How to write a Python array`
