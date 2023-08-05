@@ -15,7 +15,7 @@ So, it's important to learn how to type in the terminal and also how to navigate
 
 
 **To learn the command-line**, a great resource would be [Command Line Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-command-line-basics) which supplements readings from [The Unix Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
-- For The Unix Shell, the Odin Project recommends working through modules the first 4 modules but Module 4: Pipes and Filters can be skipped for now.
+- For The Unix Shell, the Odin Project recommends working through the first 4 modules but Module 4: Pipes and Filters can be skipped for now.
 
 ---
 ## Beginner: Git & GitHub
