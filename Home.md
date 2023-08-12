@@ -49,7 +49,7 @@ Debugging Git Resource: [Oh Shit, Git!?!](https://ohshitgit.com/)
 
 ## Beginner: Learning Python
 If you are new to programming or new to the Python language and want to learn it, a great beginner resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
-- If you are learning with the Python MOOC, I would recommend using Visual Studio Code w/ the TestMyCode extension installed.
+- If you are learning with the Python MOOC, I would recommend using [Visual Studio Code](https://code.visualstudio.com/) w/ the [TestMyCode extension](https://marketplace.visualstudio.com/items?itemName=moocfi.test-my-code) installed.
 - [Harvard: CS50P](https://cs50.harvard.edu/python/2022/) is great if you prefer a video and lecture style of learning. David Malan is a great lecturer and does a good job at explaining the concepts.
 - [University of Michigan: Python for Everybody](https://www.coursera.org/specializations/python) for concepts broken down into shorter videos and parts.
 
