@@ -49,7 +49,7 @@ If you are new to programming or new to the Python language and want to learn it
 Personal advice is to not be overwhelmed by     **what** resource to use but rather to just pick one and stick with it.
 
 ---
-## Beginner: Python (w/ Programming Experience)
+## Beginner: Learning Python (w/ Programming Experience)
 
 If you are transitioning from Core Programming or have pre-existing knowledge of programming languages such as Java and want to learn Python without consulting any new tutorials or code, you can consider learning as you think in Java syntax/concepts and translate it into Python through googling how to do certain things the Python way. Programming concepts stay the same no matter which language you are using; the main differences between languages are syntaxes and the levels of abstractions.
 
