@@ -3,7 +3,13 @@
 
 ## Start Here:
 Highly recommend reading **everything** but here is a a TL;DR guide to navigating this page:
+- Beginner with **NO programming experience** but want to learn coding and the tools associated with development. **READ EVERYTHING**, starting with [[Section: Command-Line]](https://github.com/Team488/Matrix-Curriculum/wiki#beginner-command-line) and moving on.
 
+- No experience and want to jump straight into learning coding: [[Section: Learning Python]](https://github.com/Team488/Matrix-Curriculum/wiki#beginner-learning-python)
+
+- Coming from Core Programming or AP Computer Science and already know Java and want to learn Python: [[Section: Learning Python w/ Programming Experience]](https://github.com/Team488/Matrix-Curriculum/wiki#beginner-learning-python-w-programming-experience)
+
+- Already know Python or C++ and want to jump straight into Computer Vision: [[Section: Computer Vision Curriculum]](https://github.com/Team488/Matrix-Curriculum/wiki#computer-vision-curriculum)
 
 ## Beginner: Command-Line
 
@@ -71,8 +77,9 @@ Can I use C++ instead?
 - Yes. Normally, we first prototype in Python and if speed is an issue, we will rewrite it into C++. However, if you want a challenge and try using C++, by all means, go for it.
 
 ---
-## Experimental Curriculum:
+## Computer Vision Curriculum:
 TODO: Add code to the repository of example code such as image manipulations, using apriltags, camera calibrations.. etc. and add links to the resources or write our own tutorial.
+NOTE: WORK IN PROGRESS - STILL NEEDS MORE WORK.
 
 1. Introduction to Images
    - Pixels, Image Manipulation, Color Space
