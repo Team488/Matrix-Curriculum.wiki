@@ -1,31 +1,37 @@
 # FRC488 - Computer Vision (Mock) Curriculum
+
+
+## Start Here:
+Highly recommend reading **everything** but here is a a TL;DR guide to navigating this page:
+
+
 ## Beginner: Command-Line
 
-The command-line is especially important to learn for development because we compile our tools and code via the command-line. We can, however, use an editor/IDE like VS Code, PyCharm, Eclipse to compile our code but that requires a lot of set up to get it right. Even with that, some toIt will also instruct us the usage of feeding inols would require specially tuned parameters to be ran in which the IDE cannot do.   
+The command-line is especially important to learn for development because we compile our tools and code via the command-line. We can, however, use an editor/IDE like VS Code, PyCharm, or Eclipse to compile code but that requires a lot of set up to get it right. Even with that, some implementations would require specially tuned parameters/arguments that needs to be supplied to the command-line in which the IDE cannot do.   
 
-For example, our MainReactor program can be ran differently based on what arguments is specified in the command-line
-- `> ./main_reactor` is a single argument command which will print out the proper command-line usage of MainReactor. So, it will redirect us to use`./main_reactor config[:name][@source]`
+For example, our MainReactor program can be ran differently based on what arguments is specified to the terminal:
+- `> ./main_reactor` is a single argument command which will print out the proper command-line usage of MainReactor. So, it will print to the screen with instructions on how to use the program. Ex: `./main_reactor config[:name][@source]`
 - `> ./main_reactor rs_color` would initialize the program to run with RealSense Color (rs_color) cameras
 - `> ./main_reactor rs_color rs_depth` would initalize the program to run with RealSense Color (rs_color) and RealSense Depth (rs_depth) cameras.
 - `> ./main_reactor dai_color dai_depth` would initialize the program to run with DepthAI Color and DepthAI Depth cameras.
 
-Note: All these are program specific and the arguments varies based on how the code is written. `rs_color`, `rs_depth`, `dai_color` dai_depth` are how we configured our presets for the code to run.
+Note: All these are program specific and the arguments varies based on how the code is written. `rs_color`, `rs_depth`, `dai_color` dai_depth` are how we configured our presets for the code to run. Not ALL code requires multiple arguments to be specified.
 
-So, it's important to learn how to type in the terminal and also how to navigate through it to write and run code.
+So, it's important to learn how to type in the terminal and basics terminal navigation.
 
 
-**To learn the command-line**, a great resource would be [Command Line Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-command-line-basics) which supplements readings from [The Unix Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
+**TL;DR If you want to learn the command-line**, a great resource would be [Command Line Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-command-line-basics) which supplements readings from [The Unix Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
 - For The Unix Shell, the Odin Project recommends working through the first 4 modules but Module 4: Pipes and Filters can be skipped for now.
 
 ---
 ## Beginner: Git & GitHub
 In short, Git is used for source code management. It allows us to store code and track changes that are made to the it. Additionally, it allows us to work on code collaboratively and on different devices. Git is the version control system that manages the source code whereas GitHub is the cloud-based hosting services that allows for repostitory management.
 
-- Very bad and not accurate example but Github is essentially a Google Drive but built for coding. You can store files on the cloud, share your files with other people, view the editing history.. etc.
+- Bad and inaccurate example but in simpler terms, Github is essentially a Google Drive but designed for coding. You can store documents on the cloud, share your documents with other people, view the editing history.. etc. 
 
 [Git Basics by The Odin Project](https://www.theodinproject.com/lessons/foundations-git-basics) or [Complete Git and Github Tutorial (Video)](https://www.youtube.com/watch?v=apGV9Kg7ics) or [Pro Git Book by Scott Chacon](https://git-scm.com/book/en/v2) are all great resources for learning Git. Pick your poison.
 
-After learning the basics, some important git fundamentals to learn would be:
+After learning the basics, some **important** git fundamentals to learn would be:
 - Branching w/ Git: [Learn Git Branching](https://learngitbranching.js.org/)
     - Visually learn more about committing, branching and basic source tree navigation.
 - Submodules: [Working with submodules by GitHub](https://github.blog/2016-02-01-working-with-submodules/)
@@ -35,7 +41,7 @@ Debugging Git Resource: [Oh Shit, Git!?!](https://ohshitgit.com/)
 
 ---
 
-## Beginner: Python (Zero Programming Experience)
+## Beginner: Learning Python
 If you are new to programming or new to the Python language and want to learn it, a great beginner resource would be [Automate The Boring Stuff With Python](https://automatetheboringstuff.com/) and [Python MOOC by University of Helsinki](https://programming-23.mooc.fi/).
 - [Harvard: CS50P](https://cs50.harvard.edu/python/2022/) is great if you prefer a video and lecture style of learning. David Malan is a great lecturer and does a good job at explaining the concepts.
 - [University of Michigan: Python for Everybody](https://www.coursera.org/specializations/python) for concepts broken down into shorter videos and parts.
